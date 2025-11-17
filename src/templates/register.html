@@ -1,0 +1,38 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Registrarse - Avanti{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'css/register.css' %}">
+{% endblock %}
+
+{% block content %}
+  <div class="logo-side">
+    <a href="{% url 'index' %}">
+      <img src="{% static 'img/logo_oficial2.svg' %}" alt="Logo Avanti" class="logo-img">
+    </a>
+  </div>
+
+  <div class="form-side">
+    <form method="POST" class="register-form">
+      {% csrf_token %}
+      
+      <label for="first_name">Nombre</label>
+      <input type="text" id="first_name" name="first_name" required>
+
+      <label for="last_name">Apellido</label>
+      <input type="text" id="last_name" name="last_name" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="password">Contraseña</label>
+      <input type="password" id="password" name="password" required>
+
+      <button type="submit" class="register-btn">Guardar</button>
+
+      <a href="{% url 'login' %}" class="link">¿Ya tenés cuenta? Iniciar sesión</a>
+    </form>
+  </div>
+{% endblock %}

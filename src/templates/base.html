@@ -1,21 +1,20 @@
+{% load static %}
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <title>{% block title %}Avanti{% endblock %}</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{% block title %}Avanti{% endblock %}</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- CSS global -->
+  <link rel="stylesheet" href="{% static 'css/global.css' %}">
+
+  <!-- CSS por página -->
+  {% block extra_css %}{% endblock %}
 </head>
 <body>
-    <header>
-        <h2>Proyecto Avanti</h2>
-        <nav>
-            <a href="/">Inicio</a> |
-        </nav>
-    </header>
-
-    <hr>
-
-    <main>
-        {% block contenido %}{% endblock %}
-    </main>
+  {% block content %}{% endblock %}
 </body>
 </html>

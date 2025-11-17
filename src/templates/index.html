@@ -1,8 +1,30 @@
-{% extends "base.html" %}
+{% extends 'base.html' %}
+{% load static %}
 
-{% block title %}Inicio{% endblock %}
+{% block title %}Inicio - Avanti{% endblock %}
 
-{% block contenido %}
-<h1>Bienvenido al Proyecto Avanti</h1>
-<p>Esta es la página principal.</p>
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'css/index.css' %}">
+{% endblock %}
+
+{% block content %}
+<div class="container">
+  <div class="logo">
+    <div class="logo-icon">
+      <img src="{% static 'img/logo.svg' %}" alt="Avanti logo" />
+    </div>
+  </div>
+
+  <h1 class="welcome-title">¡Bienvenido a Avanti!</h1>
+  <p class="welcome-text">
+    Somos un lugar seguro para aquellos que no saben dónde encontrarlo. Animate y te ayudaremos a avanzar.
+  </p>
+
+    <a href="{% url 'login' %}" class="btn-primary">Iniciar sesión</a>
+    <a href="{% url 'register' %}" class="register-link">Registrarse</a>
+    
+</div>
+<button class="alert-btn">
+  <div class="alert-icon"></div>
+</button>
 {% endblock %}

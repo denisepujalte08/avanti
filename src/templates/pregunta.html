@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Componente de Situación</title>
+    <!-- Incluimos Tailwind CSS para los estilos -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Agregamos el color personalizado de Avanti a Tailwind */
+        .bg-avanti-mint {
+            background-color: #00C8B3;
+        }
+        .text-avanti-mint {
+            color: #00C8B3;
+        }
+        /* Para los botones de radio personalizados */
+        .form-radio:checked {
+            background-image: url('data:image/svg+xml;charset=UTF-8,<svg viewBox="0 0 16 16" fill="%2300C8B3" xmlns="http://www.w3.org/2000/svg"><circle cx="8" cy="8" r="3"/></svg>');
+            border-color: #00C8B3;
+        }
+        .form-radio:focus {
+            box-shadow: 0 0 0 3px rgba(0, 200, 179, 0.3);
+            border-color: #00C8B3;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 flex items-center justify-center min-h-screen p-4">
+
+    <!-- Tarjeta principal del componente -->
+    <div class="bg-white p-8 md:p-10 rounded-2xl shadow-xl max-w-2xl w-full font-sans">
+
+        <!-- Título -->
+        <h1 class="text-2xl font-bold text-gray-800 mb-2">
+            Cuéntanos sobre tu situación
+        </h1>
+
+        <!-- Subtítulo -->
+        <p class="text-gray-600 mb-6">
+            Esta información nos ayudará a personalizar tu experiencia y brindarte el mejor apoyo posible.
+        </p>
+
+        <!-- Barra de progreso -->
+        <div class="w-full bg-gray-200 rounded-full h-2 mb-8">
+            <!-- Progreso (Cambiado a color menta) -->
+            <div class="bg-avanti-mint h-2 rounded-full" style="width: 25%"></div>
+        </div>
+
+        <!-- Pregunta -->
+        <h2 class="text-lg font-semibold text-gray-800 mb-6">
+            ¿Con qué frecuencia experimentas situaciones que te hacen sentir incómodo/a o mal?
+        </h2>
+
+        <!-- Opciones (Formulario) -->
+        <form action="#">
+            <div class="space-y-5 mb-8">
+                
+                <label class="flex items-center p-4 border border-gray-200 rounded-lg cursor-pointer hover:border-avanti-mint hover:bg-teal-50 transition-all">
+                    <input type="radio" name="frecuencia" value="nunca" class="form-radio h-5 w-5 text-avanti-mint border-gray-300 focus:ring-avanti-mint">
+                    <span class="ml-4 text-gray-700 text-base">Nunca</span>
+                </label>
+
+                <label class="flex items-center p-4 border border-gray-200 rounded-lg cursor-pointer hover:border-avanti-mint hover:bg-teal-50 transition-all">
+                    <input type="radio" name="frecuencia" value="raramente" class="form-radio h-5 w-5 text-avanti-mint border-gray-300 focus:ring-avanti-mint">
+                    <span class="ml-4 text-gray-700 text-base">Raramente</span>
+                </label>
+
+                <label class="flex items-center p-4 border border-gray-200 rounded-lg cursor-pointer hover:border-avanti-mint hover:bg-teal-50 transition-all">
+                    <input type="radio" name="frecuencia" value="a_veces" class="form-radio h-5 w-5 text-avanti-mint border-gray-300 focus:ring-avanti-mint">
+                    <span class="ml-4 text-gray-700 text-base">A veces</span>
+                </label>
+
+                <label class="flex items-center p-4 border border-gray-200 rounded-lg cursor-pointer hover:border-avanti-mint hover:bg-teal-50 transition-all">
+                    <input type="radio" name="frecuencia" value="frecuentemente" class="form-radio h-5 w-5 text-avanti-mint border-gray-300 focus:ring-avanti-mint">
+                    <span class="ml-4 text-gray-700 text-base">Frecuentemente</span>
+                </label>
+
+                <label class="flex items-center p-4 border border-gray-200 rounded-lg cursor-pointer hover:border-avanti-mint hover:bg-teal-50 transition-all">
+                    <input type="radio" name="frecuencia" value="siempre" class="form-radio h-5 w-5 text-avanti-mint border-gray-300 focus:ring-avanti-mint">
+                    <span class="ml-4 text-gray-700 text-base">Siempre</span>
+                </label>
+
+            </div>
+
+            <!-- Botones de navegación -->
+            <div class="flex justify-between items-center">
+                <!-- Botón "Anterior" (Estilo de la imagen) -->
+                <button type="button" class="py-3 px-8 bg-white border border-gray-300 text-gray-700 rounded-full font-semibold hover:bg-gray-50 transition-all">
+                    Anterior
+                </button>
+
+                <!-- Botón "Siguiente" (Cambiado a color menta) -->
+                <button type="submit" class="py-3 px-8 bg-avanti-mint text-white rounded-full font-semibold hover:bg-opacity-90 transition-all shadow-lg shadow-teal-500/30">
+                    Siguiente
+                </button>
+            </div>
+
+        </form>
+
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,50 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Inicio - Avanti{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'css/inicio.css' %}">
+{% endblock %}
+
+{% block content %}
+<div class="main-container">
+  <div class="logo-side">
+    <img src="{% static 'img/logo.svg' %}" alt="Avanti logo" class="logo-img">
+  </div>    
+
+  <div class="menu-container">
+    <div class="menu-toggle">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <nav class="side-menu" id="sideMenu">
+      <ul>
+        <li><a href="#">Consultas</a></li>
+        <li><a href="#">Progreso</a></li>
+        <li><a href="#">Preferencias</a></li>
+        <li><a href="#">Cerrar sesión</a></li>
+      </ul>
+    </nav>
+  </div>
+  
+  <div class="content">
+    <h1>¡Hola!</h1>
+    <h2>¿Cómo te sentís hoy?</h2>
+
+    <div class="slider-container">
+      <input type="range" min="1" max="5" value="1" class="slider" id="moodRange">
+      <div class="faces">
+        <img src="{% static 'img/carita1.png' %}" alt="Muy feliz" class="face">
+        <img src="{% static 'img/carita2.png' %}" alt="Feliz" class="face">
+        <img src="{% static 'img/carita3.png' %}" alt="Neutral" class="face">
+        <img src="{% static 'img/carita4.png' %}" alt="Triste" class="face">
+        <img src="{% static 'img/carita5.png' %}" alt="Muy triste" class="face">
+       </div>
+
+    </div>
+  </div>
+</div>
+{% endblock %}

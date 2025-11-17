@@ -1,17 +1,22 @@
-from django.shortcuts import render
+from django.shortcuts import render, redirect
+from django.contrib.auth.decorators import login_required
 
-def inicio(request):
+def index(request):
     return render(request, "index.html")
 
-def login(request):
+def pregunta(request):
     context = {}
-    if request.method == "POST":
-        email = request.POST.get("email")
-        password = request.POST.get("password")
+    return render(request, "pregunta.html", context)
 
-        if email and password:
-            context["mensaje"] = f"Bienvenido, {email}!"
-        else: 
-            context["mensaje"] = f"Debe completar ambos campos!"
-    # ESTO HABIA CAMBIADO
-    return render(request, "login.html", context)
+def login(request):
+    if request.method == "POST":
+        email = request.POST.get("email", default=None)
+        password = request.POST.get("password", default=None)
+    return render(request, 'login.html')
+ 
+def register(request):
+    return render(request, 'register.html')
+
+#@login_required
+def inicio_usuario(request):
+    return render(request, "inicio.html")

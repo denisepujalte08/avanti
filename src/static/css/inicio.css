@@ -1,0 +1,135 @@
+body {
+
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Logo lateral */
+.logo-side {
+  position: absolute;
+  top: 23px;
+  left: 18px;
+}
+
+.logo-img {
+  width: 60px;
+  height: 60px;   
+  object-fit: contain; 
+}
+
+/* Contenido principal */
+.main-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  text-align: center;
+}
+
+h1 {
+  color: #00C8B3;
+  font-size: 52px;
+  margin-bottom: 10px;
+}
+
+h2 {
+  color: #00C8B3;
+  font-size: 36px;
+  margin-bottom: 40px;
+}
+
+/* Slider */
+.slider-container {
+  width: 90%;
+  max-width: 600px;
+}
+
+.slider {
+  width: 110%;
+  height: 8px;
+  border-radius: 5px;
+  background: #ccc;
+  outline: none;
+  margin-bottom: 20px;
+}
+
+/* Caritas */
+.faces {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  width: 100%;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+img.face:hover {
+  transform: scale(1.1);
+}
+
+.faces img:nth-child(1) {margin-left: -20px;}
+.faces img:nth-child(2) { margin-left: 10px; }
+.faces img:nth-child(3) { margin-left: 5px; }
+.faces img:nth-child(4) { margin-left: 10px; }
+.faces img:nth-child(5) { margin-left: 15px; } 
+
+.menu-container {
+  position: fixed;
+  top: 95px;
+  left: 33px; 
+  z-index: 1100;
+}
+
+.menu-toggle {
+  cursor: pointer;
+  width: 30px;
+  height: 25px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.menu-toggle span {
+  height: 4px;
+  width: 100%;
+  background-color: #333;
+  border-radius: 2px;
+  transition: 0.3s;
+}
+
+.side-menu {
+  position: fixed;
+  left: -250px;
+  top: 0;
+  height: 100vh;
+  width: 180px;
+  background-color: #fff;
+  box-shadow: 4px 0 12px rgba(0, 0, 0, 0.1);
+  transition: left 0.3s ease;
+  padding-top: 100px;
+  z-index: 1000;
+}
+
+/* Menú abierto al pasar el mouse */
+.menu-container:hover .side-menu {
+  left: 0;
+}
+
+.side-menu ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.side-menu li {
+  margin: 20px 0;
+  text-align: center;
+}
+
+.side-menu a {
+  color: #00C8B3;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 500;
+}
